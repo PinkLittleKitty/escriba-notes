@@ -1,5 +1,5 @@
 {
-  "theme": "light",
+  "theme": "catppuccin-mocha",
   "fontFamily": "Inter, sans-serif",
   "fontSize": 16,
   "autoSave": true,
